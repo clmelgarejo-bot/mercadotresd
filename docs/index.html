@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f4ed">
+<title>Catálogo de Productos MercadoTresD</title>
+<style>
+:root{color-scheme:light;--ink:#26352d;--paper:#f7f4ed;--card:#fffdf8;--line:#e3dfd6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+header{max-width:1280px;margin:0 auto;padding:30px 28px 0;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+h1{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.035em}
+h1 span{color:#9a432f}
+.contact{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.contact p{margin:0;color:#526158;font-size:13px;font-weight:700;white-space:nowrap}
+.links{display:flex;gap:8px}.links a{min-height:38px;display:inline-flex;align-items:center;gap:7px;padding:0 10px;border:1px solid var(--line);border-radius:11px;background:white;color:#45584b;font-size:12px;font-weight:700;text-decoration:none}
+.links a:first-child{color:#793c63}.links a:last-child{color:#18784d}.links svg{width:18px;height:18px;flex:none}
+.grid{max-width:1280px;margin:0 auto;padding:20px 28px 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.card{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:0 5px 20px #15231c08}
+.photo{height:260px;padding:12px;display:grid;place-items:center;background:#fff}.photo img{display:block;width:100%;height:100%;object-fit:contain}
+.caption{padding:14px 16px 16px}.caption small{display:block;color:#758078;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.caption h2{margin:7px 0 4px;font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.15}
+.caption p{margin:0;color:#68746b;font-size:12px;line-height:1.5;min-height:18px}
+.caption strong{display:block;margin-top:12px;padding-top:10px;border-top:1px solid #eeeae2;font-size:16px}
+@media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.photo{height:230px}}
+@media(max-width:650px){header{padding:22px 12px 0;gap:14px}h1{font-size:30px}.contact{width:100%;justify-content:space-between;padding:9px 10px}.contact p{font-size:12px}.links a{min-height:36px;padding:0 8px;font-size:11px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:14px 12px 28px}.card{border-radius:14px}.photo{height:180px;padding:8px}.caption{padding:11px 12px 13px}.caption small{font-size:8px}.caption h2{font-size:16px;min-height:36px}.caption p{font-size:10px;min-height:44px}.caption strong{margin-top:8px;padding-top:8px;font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Catálogo de Productos <span>MercadoTresD</span></h1>
+<div class="contact"><p>Contactar por mensaje</p><div class="links">
+<a href="https://www.instagram.com/Mercado3dccp/" target="_blank" rel="noreferrer" aria-label="Perfil de Instagram de Mercado TresD"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.7" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a>
+<a href="https://wa.me/56965914007?text=Hola%20Mercado%20TresD%2C%20tengo%20una%20consulta." target="_blank" rel="noreferrer" aria-label="Contactar a Mercado TresD por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.8 9.8 0 0 0-8.4 14.9L2.3 21.7l4.9-1.3A10 10 0 1 0 12 2Z"/><path fill="white" d="M8.2 7.3c.2-.4.5-.4.8-.4h.5c.2 0 .4.1.5.4l.8 2c.1.3.1.5-.1.7l-.7.8c-.2.2-.2.4-.1.6.7 1.3 1.7 2.3 3 2.9.2.1.4.1.6-.1l.9-1c.2-.2.4-.3.7-.2l2.1 1c.3.1.4.3.4.5 0 .3-.1 1.5-.8 2.1-.6.6-1.5.9-2.5.7-1.1-.2-2.6-.7-4.4-2.3-2.2-1.9-3.5-4.3-3.6-5.8 0-.8.2-1.4.6-1.9.4-.4.8-.7 1.3-.7Z"/></svg>WhatsApp</a>
+</div></div>
+</header>
+<main class="grid" aria-label="Productos">
+<article class="card"><div class="photo"><img src="./productos/ardilla-ojos-moviles.png" alt="Ardilla ojos móviles" loading="lazy"></div><div class="caption"><small>Figura interactiva</small><h2>Ardilla ojos móviles</h2><p>10 cm de alto · 1 día de fabricación</p><strong>$9.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/dinosaurio-ojos-moviles.png" alt="Dinosaurio ojos móviles" loading="lazy"></div><div class="caption"><small>Figura interactiva</small><h2>Dinosaurio ojos móviles</h2><p>10 cm de alto · 1 día de fabricación</p><strong>$9.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/exhibidor-autos-escala-1-43.png" alt="Exhibidor autos escala 1/43" loading="lazy"></div><div class="caption"><small>Para coleccionistas</small><h2>Exhibidor autos escala 1/43</h2><p>Colores a elección · 1 día de fabricación</p><strong>$6.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/tag-nfc-diskette-3-5.png" alt="Tag NFC diskette 3,5″" loading="lazy"></div><div class="caption"><small>Tecnología útil</small><h2>Tag NFC diskette 3,5″</h2><p>Desde 4 cm · 1 día de fabricación</p><strong>$5.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/lapicero-forma-de-basurero.png" alt="Lapicero forma de basurero" loading="lazy"></div><div class="caption"><small>Para tu escritorio</small><h2>Lapicero forma de basurero</h2><p>14 cm de alto · 2 días de fabricación</p><strong>$11.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/michael-jackson-25-cm.png" alt="Michael Jackson" loading="lazy"></div><div class="caption"><small>Figura decorativa</small><h2>Michael Jackson</h2><p>25 cm de alto · 3 días de fabricación</p><strong>$29.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/macetero-mario-bros.png" alt="Macetero Mario Bros." loading="lazy"></div><div class="caption"><small>Decoración para plantas</small><h2>Macetero Mario Bros.</h2><p>12 cm de alto · Colores a elección · 1 día de fabricación</p><strong>$13.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/colgador-llaves-wasted.png" alt="Colgador de llaves Wasted" loading="lazy"></div><div class="caption"><small>Organización para el hogar</small><h2>Colgador de llaves Wasted</h2><p>13 cm · Colores a elección · 1 día de fabricación</p><strong>$7.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/totem-banda-tool.png" alt="Tótem banda TOOL" loading="lazy"></div><div class="caption"><small>Decoración musical</small><h2>Tótem banda TOOL</h2><p>13 cm · 1 día de fabricación</p><strong>$16.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/posavasos-bandera-chilena.png" alt="Posavasos bandera chilena" loading="lazy"></div><div class="caption"><small>Accesorios para el hogar</small><h2>Posavasos bandera chilena</h2><p>6 unidades · 1 día de fabricación</p><strong>$8.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/llavero-snoopy.png" alt="Llavero Snoopy" loading="lazy"></div><div class="caption"><small>Accesorio personal</small><h2>Llavero Snoopy</h2><p>6 cm · 1 día de fabricación</p><strong>$3.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/llavero-hello-kitty-conejo.png" alt="Llavero Hello Kitty conejo" loading="lazy"></div><div class="caption"><small>Accesorio personal</small><h2>Llavero Hello Kitty conejo</h2><p>6 cm · 1 día de fabricación</p><strong>$3.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/totoro.png" alt="Totoro" loading="lazy"></div><div class="caption"><small>Figura decorativa</small><h2>Totoro</h2><p>Desde 6 hasta 17 cm · 1 día de fabricación</p><strong>$5.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/snoopy-figura.png" alt="Snoopy" loading="lazy"></div><div class="caption"><small>Figura decorativa</small><h2>Snoopy</h2><p>Desde 6 hasta 17 cm · 1 día de fabricación</p><strong>$5.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/panda.png" alt="Panda" loading="lazy"></div><div class="caption"><small>Figura decorativa</small><h2>Panda</h2><p>Desde 6 hasta 17 cm · 1 día de fabricación</p><strong>$5.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/recipiente-navideno.jpg" alt="Recipiente navideño" loading="lazy"></div><div class="caption"><small>Decoración para el hogar</small><h2>Recipiente navideño</h2><p>15 cm</p><strong>$15.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/no-molestar-wrc.png" alt="No molestar WRC" loading="lazy"></div><div class="caption"><small>Accesorio para habitación</small><h2>No molestar WRC</h2><p>15 cm · 1 día de fabricación</p><strong>$5.990</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/iman-rally-chile-biobio.png" alt="Imán Rally Chile Biobío" loading="lazy"></div><div class="caption"><small>Recuerdo automovilístico</small><h2>Imán Rally Chile Biobío</h2><p>9 cm · 1 día de fabricación</p><strong>$4.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/llavero-rally-chile-biobio.png" alt="Llavero Rally Chile Biobío" loading="lazy"></div><div class="caption"><small>Accesorio automovilístico</small><h2>Llavero Rally Chile Biobío</h2><p>7 cm · 1 día de fabricación</p><strong>$3.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/llavero-toyota-gr.png" alt="Llavero Toyota GR" loading="lazy"></div><div class="caption"><small>Accesorio automovilístico</small><h2>Llavero Toyota GR</h2><p>8 cm · 1 día de fabricación</p><strong>$3.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/llavero-skoda.png" alt="Llavero Skoda" loading="lazy"></div><div class="caption"><small>Accesorio automovilístico</small><h2>Llavero Skoda</h2><p>6 cm · 1 día de fabricación</p><strong>$3.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/llavero-equipo-hyundai-wrc.png" alt="Llavero Equipo Hyundai WRC" loading="lazy"></div><div class="caption"><small>Accesorio automovilístico</small><h2>Llavero Equipo Hyundai WRC</h2><p>6 cm · 1 día de fabricación</p><strong>$3.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/iman-wrc.png" alt="Imán WRC" loading="lazy"></div><div class="caption"><small>Recuerdo automovilístico</small><h2>Imán WRC</h2><p>9 cm · 1 día de fabricación</p><strong>$4.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/llavero-wrc-malla.png" alt="Llavero WRC" loading="lazy"></div><div class="caption"><small>Accesorio automovilístico</small><h2>Llavero WRC</h2><p>6 cm · 1 día de fabricación</p><strong>$3.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/llavero-toyota-gr-malla.png" alt="Llavero Toyota GR malla" loading="lazy"></div><div class="caption"><small>Accesorio automovilístico</small><h2>Llavero Toyota GR malla</h2><p>6 cm · 1 día de fabricación</p><strong>$3.000</strong></div></article>
+<article class="card"><div class="photo"><img src="./productos/llavero-gr.png" alt="Llavero GR" loading="lazy"></div><div class="caption"><small>Accesorio automovilístico</small><h2>Llavero GR</h2><p>6 cm · 1 día de fabricación</p><strong>$3.000</strong></div></article>
+</main>
+</body>
+</html>
